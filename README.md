@@ -1,5 +1,7 @@
 <img src="docs/assets/social-preview.png" alt="aloud. The first 508 audit that actually listens. A speech waveform over the text: TalkBack, VoiceOver, OpenACR, CC0." width="100%">
 
+> **This repository has moved to [uswds/aloud](https://github.com/uswds/aloud)** and is archived. The package is now `@uswds/aloud`; `@onequbitaway/aloud` is no longer updated.
+
 # aloud
 
 **The first 508 audit that actually listens.**
